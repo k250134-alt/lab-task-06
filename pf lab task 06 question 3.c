@@ -6,17 +6,18 @@ int main()
 	scanf("%d",&n);
 	printf("Enter your number:");
 	scanf("%d",&num);
-	firstdigit=num%10;
-	printf("first digit = %d",firstdigit);
+	lastdigit=num%10;
+	printf("last digit = %d",lastdigit);
 	for(i=1;i<=n-1;i++)
 	{
 		num=num/10;
 		
 	}
-	lastdigit=num;
-	printf("\nlast digit = %d",lastdigit);
+	firstdigit=num;
+	printf("\nfirst digit = %d",firstdigit);
 	sum=firstdigit+lastdigit;
 	printf("\nThe sum = %d",sum);
 	
 	
 }
+
